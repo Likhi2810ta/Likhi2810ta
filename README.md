@@ -137,11 +137,6 @@ A Gmail-style webmail app with JWT auth, a React + TypeScript frontend and a Fas
 
 ---
 
-## a mouse nibbling cheese on my contribution graph
-
-<div align="center">
-
-<img src="assets/mice.svg" alt="a mouse nibbling cheese on my contribution graph" />
 
 <br /><br />
 
