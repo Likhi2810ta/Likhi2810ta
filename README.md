@@ -137,9 +137,6 @@ A Gmail-style webmail app with JWT auth, a React + TypeScript frontend and a Fas
 
 ---
 
-
-<br /><br />
-
 <img src="https://github-readme-stats.vercel.app/api?username=Likhi2810ta&show_icons=true&hide_border=true&bg_color=f7efe1&title_color=5a3d2b&icon_color=a9744f&text_color=6f4e37" height="150" alt="stats" />
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Likhi2810ta&hide_border=true&background=f7efe1&ring=a9744f&fire=d4a373&currStreakLabel=5a3d2b&sideLabels=6f4e37&currStreakNum=5a3d2b&sideNums=5a3d2b&dates=8b6b4e" height="150" alt="streak" />
 
